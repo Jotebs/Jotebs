@@ -7,8 +7,11 @@ Aqui no GitHub, você vai encontrar meus projetos pessoais, experimentos e estud
 🔧 Tecnologias
 
 HTML — intermediário
+
 CSS — intermediário
+
 JavaScript — intermediário
+
 Java — iniciante
 
 🚀 Projetos
@@ -18,12 +21,15 @@ Portfólio pessoal
 🎯 Foco atual
 
 Aprimorar Java
+
 Criar projetos próprios mais completos
+
 Evoluir no desenvolvimento back-end
 
 ✉️ Contato
 
 Email: joaovitorpereiragarcia@gmail.com
+
 Localização: Jales – SP
 
 Caminhando no meu ritmo, construindo algo melhor a cada projeto.
