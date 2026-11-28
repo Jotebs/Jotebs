@@ -24,7 +24,8 @@ Estudante de Engenharia de Software no **IFSP (Campus São Carlos)**, em busca d
 
 ## 🏆 Participações
 
-- **Maratonas de programação:** InterIF (IFSP) e Maratona da Atlética (WeComp - IFSP)
+- **Maratonas de programação:** InterIF (IFSP), Maratona da Atlética (WeComp - IFSP) e Maratona M@U (SECOMP - UFSCar)
+- **Inovação e Startups:** Sebrae Supernova 2026 (9º lugar)
 - **Eventos:** TDC Stage SCX 2026, GEMA Code & Career e VII WeComp 2026
 
 ## 📫 Contato
