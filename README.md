@@ -1,35 +1,33 @@
-👋 Olá! Eu sou o João Vitor
+# Olá, eu sou o João Vitor 👋
 
-Sou estudante de Engenharia de Software no IFSP e estou construindo minha base com calma e consistência.
-Trabalho com HTML, CSS e JavaScript em nível intermediário, e estou iniciando no básico de Java.
-Aqui no GitHub, você vai encontrar meus projetos pessoais, experimentos e estudos — sempre buscando evoluir um pouco mais a cada novo código.
+Estudante de Engenharia de Software no **IFSP (Campus São Carlos)**, em busca do primeiro **estágio em desenvolvimento Backend**. Aqui no GitHub estão meus projetos, estudos e experimentos de programação.
 
-🔧 Tecnologias
+## 🛠️ Stack
 
-HTML — intermediário
+- **Linguagens:** Java, Python, C, JavaScript, HTML5, CSS3
+- **Conceitos:** Programação Orientada a Objetos, Algoritmos, Estruturas de Dados, CRUD, Manipulação de Arquivos
+- **Ferramentas:** Git e GitHub
+- **Complementar:** Fundamentos de Nuvem (AWS), Introdução a Cibersegurança (IBM)
+- **Idiomas:** Português (nativo) e Inglês C2 (certificado EF SET, 82/100)
 
-CSS — intermediário
+## 🚀 Projetos em destaque
 
-JavaScript — intermediário
+- [**Sistema Bancário Simples**](https://github.com/Jotebs/Conta-Bancaria-em-Java) (Java): simulação de operações bancárias no console (conta, depósito, saque e saldo), praticando Programação Orientada a Objetos.
+- [**Sistema de Gerenciamento de Hotel**](https://github.com/Jotebs/projeto_hotel) (Python): gestão de clientes, apartamentos e reservas, desenvolvido em equipe na disciplina APR1.
+- [**Sistema de Gerenciamento de Locadora de Veículos**](https://github.com/Jotebs/concessionaria_em_C) (C): gestão de frota (cadastro, aluguel, devolução e remoção) com structs, busca e ordenação.
 
-Java — iniciante
+## 🎯 Foco atual
 
-🚀 Projetos
+- Aprimorar Java
+- Criar projetos próprios mais completos
+- Evoluir no desenvolvimento Backend
 
-Portfólio pessoal
+## 🏆 Participações
 
-🎯 Foco atual
+- **Maratonas de programação:** InterIF (IFSP) e Maratona da Atlética (WeComp - IFSP)
+- **Eventos:** TDC Stage SCX 2026, GEMA Code & Career e VII WeComp 2026
 
-Aprimorar Java
+## 📫 Contato
 
-Criar projetos próprios mais completos
-
-Evoluir no desenvolvimento back-end
-
-✉️ Contato
-
-Email: joaovitorpereiragarcia@gmail.com
-
-Localização: Jales – SP
-
-Caminhando no meu ritmo, construindo algo melhor a cada projeto.
+- [LinkedIn](https://www.linkedin.com/in/joaovitorgarcia)
+- [joaovitorpereiragarcia@gmail.com](mailto:joaovitorpereiragarcia@gmail.com)
